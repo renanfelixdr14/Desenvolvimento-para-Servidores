@@ -1,0 +1,27 @@
+package packageOrientacao;
+
+/**
+ *
+ * @author Renan Felix
+ */
+public class Conta {
+    int numero;
+    double saldo;
+    double limite = 100;
+    
+    void deposita (double valor) {
+        this.saldo += valor;
+    }
+    
+    void saca (double valor) {
+        this.saldo -= valor;
+    }
+    
+    void imprimeExtrato() {
+        System.out.println("Saldo: " + this.saldo);
+    }
+    
+    double consultaSaldoDiponivel() {
+        return this.saldo + this.limite;
+    }
+}
