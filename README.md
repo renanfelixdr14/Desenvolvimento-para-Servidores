@@ -1,2 +1,3 @@
 # Desenvolvimento-para-Servidores
-Repositório Matéria faculdade 4 semestre
+Repositório da Matéria de desenvolvimento de softwares
+para servidores em java.
